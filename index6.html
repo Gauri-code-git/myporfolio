@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Currency Converter with Flags</title>
+  <link rel="stylesheet" href="style6.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- LOGIN -->
+    <div id="loginSection">
+      <h1>Login</h1>
+      <input type="text" id="username" placeholder="Username" />
+      <input type="password" id="password" placeholder="Password" />
+      <button onclick="login()">Login</button>
+      <p id="loginError" class="error"></p>
+    </div>
+
+    <!-- CONVERTER -->
+    <div id="converterSection" style="display: none;">
+      <h1>Currency Converter</h1>
+
+      <label for="amount">Amount</label>
+      <input type="number" id="amount" placeholder="Enter amount" />
+
+      <label for="fromCurrency">From</label>
+      <div class="dropdown-container">
+        <img id="fromFlag" class="flag-icon" src="" alt="From Flag" />
+        <select id="fromCurrency" onchange="updateFlagAndLabel('fromCurrency', 'fromFlag')"></select>
+      </div>
+
+      <label for="toCurrency">To</label>
+      <div class="dropdown-container">
+        <img id="toFlag" class="flag-icon" src="" alt="To Flag" />
+        <select id="toCurrency" onchange="updateFlagAndLabel('toCurrency', 'toFlag')"></select>
+      </div>
+
+      <button onclick="convert()">Convert</button>
+      <div id="result"></div>
+    </div>
+  </div>
+
+  <script src="script6.js"></script>
+</body>
+</html>
+
